@@ -20,8 +20,11 @@ Dit zijn de _Opportunities_ en _Diagnostics_ die uit de Performance test zijn ge
 # Javascript
 Als je de javascript van Hema uitschakelt, krijg je een balk/melding dat je het aan moet zetten om van alle functies te kunnen "profiteren".
 ![image](https://github.com/Einanas/break-the-web/assets/144671961/db448fb2-1896-4635-b4d6-8adb9b8de28d)
+* Inspecteren
+* Ctrl + Shift + P
+* javascript intypen
 
 
 # muis trackpad
-Je kan niet tabben door de website dus het is toegankelijk zonder een muis.
+Je kan niet tabben door de website dus het is niet toegankelijk zonder een muis omdat de focus state niet beschikbaar is.
 
