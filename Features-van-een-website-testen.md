@@ -33,5 +33,9 @@ Om dit te kunnen doen doe je het als volgt:
 ##  muis trackpad
 Je kan niet tabben door de website dus het is niet toegankelijk zonder een muis omdat de focus state niet beschikbaar is.
 
-# Site 2
+# Site 2 Albert Heijm
+# Performance test
+Ik heb de Performance van Albert Heijn getest in dit komt er uit: 
+![image](https://github.com/Einanas/break-the-web/assets/144671961/7369d133-42d7-4b53-9f15-b0bfde42f511)
+
 
