@@ -33,9 +33,14 @@ Om dit te kunnen doen doe je het als volgt:
 ##  muis trackpad
 Je kan niet tabben door de website dus het is niet toegankelijk zonder een muis omdat de focus state niet beschikbaar is.
 
-# Site 2 Albert Heijm
+# Site 2 Albert Heijn
 # Performance test
 Ik heb de Performance van Albert Heijn getest in dit komt er uit: 
-![image](https://github.com/Einanas/break-the-web/assets/144671961/7369d133-42d7-4b53-9f15-b0bfde42f511)
+![image](https://github.com/Einanas/break-the-web/assets/144671961/17e0a792-ac38-4f66-8b4d-aab2e303f31d)
+* First Contentful Paint is op 1.1s en dat is matig;
+* Largest Contentful Paint ook is 2.2s en dat is matig;
+* Total Blocking Time is slecht en dat houdt in dat 990ms veelste lang is en het best onder de 50ms kan blijven voor een goede responsive website;
+* Cumulative Layout Shift is in orde;
+* Speed Index is 2.5s en dat is slecht want een snelheid om een website te laten opstarten is al goed onder 2 seconde.
 
 
